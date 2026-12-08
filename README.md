@@ -30,27 +30,31 @@ A simulated trading bot built on asyncio, FastAPI, Redis, and the Binance WebSoc
 ## Experience
 
 **FutureLink Corporation** — Senior Python Developer & Linux Systems Engineer · Remote · 2018–present
+
 Asynchronous Python backends and APIs with FastAPI, Flask, and Django. AI coding agents integrated into daily delivery behind strict pytest coverage and architectural review. Ansible-based provisioning and zero-downtime deploys. PostgreSQL and Redis storage and caching layers.
 
 **Liit SA** — Distributed Systems & Python Backend Engineer · Remote · 2015–2018
+
 Event-driven microservices processing **100,000+ daily financial transactions at 99.99% availability**. Relational and NoSQL schemas with sub-100 ms API responses. Python automation for self-healing infrastructure.
 
 **Perla Airlines** — Head of Systems & Linux Infrastructure · 2007–2018
+
 **75+ enterprise Linux and Windows servers** at a **99.5% uptime SLA**. Configuration management and automated deployments with Ansible and Python, cutting manual operational work by 60%. Internal Python backends for airline operations and data workflows.
 
 **Conviasa** — Linux Systems Administrator · 2004–2007
+
 Enterprise Linux servers, virtualisation, and Python automation for mission-critical airline operations.
 
 Earlier: enterprise systems and network administration at Grupo de Empresas J.S. / CANIA-Fundación Polar (1999–2004), and financial transaction systems at Banco Unión, Santander Investment Securities, and ING Bank (1996–1999).
 
 ## Stack
 
-**Languages:** Python 3 (expert), Bash
-**Backend:** FastAPI, Django, Flask, AsyncIO, Pydantic, microservices, REST, SSE
-**Data:** PostgreSQL, MySQL, Redis, NoSQL
-**Systems:** Linux (Debian, Ubuntu, SUSE), Ansible, Docker, Git, GitHub Actions, CI/CD
-**Testing:** pytest, Playwright, Selenium
-**AI tooling:** multi-LLM orchestration, AI coding agents (Copilot, Claude, ChatGPT, Ollama)
+- **Languages:** Python 3 (expert), Bash
+- **Backend:** FastAPI, Django, Flask, AsyncIO, Pydantic, microservices, REST, SSE
+- **Data:** PostgreSQL, MySQL, Redis, NoSQL
+- **Systems:** Linux (Debian, Ubuntu, SUSE), Ansible, Docker, Git, GitHub Actions, CI/CD
+- **Testing:** pytest, Playwright, Selenium
+- **AI tooling:** multi-LLM orchestration, AI coding agents (Copilot, Claude, ChatGPT, Ollama)
 
 ## Writing
 
