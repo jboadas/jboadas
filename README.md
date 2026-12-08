@@ -63,7 +63,7 @@ Earlier: enterprise systems and network administration at Grupo de Empresas J.S.
 
 ## Languages
 
-Spanish (native) · English (full professional working proficiency)
+Spanish (native) · English (technical reading and written communication; spoken fluency in progress)
 
 ## Currently
 
