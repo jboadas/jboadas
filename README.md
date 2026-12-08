@@ -9,7 +9,7 @@ I build and operate backend systems that have to stay up: Python services, Postg
 ## What I do
 
 - **Python backends.** FastAPI, Django, and Flask services with AsyncIO and Pydantic; event-driven microservices, REST and streaming APIs, and the tests that keep them honest.
-- **Data quality.** Normalisation, fuzzy matching, blocking, and record linkage on dirty customer data, with precision and recall measured instead of guessed.
+- **Data quality.** Normalisation, fuzzy matching, blocking, and record linkage on dirty operational data, with precision and recall measured instead of guessed.
 - **Linux and automation.** Debian, Ubuntu, and SUSE fleets; Ansible for configuration management and zero-downtime deploys; Bash, Git, GitHub Actions, and CI/CD.
 - **AI-assisted engineering.** Multi-provider agent orchestration and AI coding agents in daily work, always behind automated tests and manual architectural review.
 
