@@ -65,4 +65,4 @@ Spanish (native) · English (full professional working proficiency)
 
 Open to remote, async-friendly senior or principal roles in Python backend engineering, data engineering, or Linux infrastructure. I work best in small teams with real production constraints, written communication, and time to do the job properly.
 
-*Last updated: December 2026. This profile is the canonical version of my CV; LinkedIn and the PDF are kept in sync from it.*
+*Last updated: December 2026.*
