@@ -54,7 +54,7 @@ Earlier: enterprise systems and network administration at Grupo de Empresas J.S.
 - **Data:** PostgreSQL, MySQL, Redis, NoSQL
 - **Systems:** Linux (Debian, Ubuntu, SUSE), Ansible, Docker, Git, GitHub Actions, CI/CD
 - **Testing:** pytest, Playwright, Selenium
-- **AI tooling:** multi-LLM orchestration, AI coding agents (Copilot, Claude, ChatGPT, Ollama)
+- **AI tooling:** multi-LLM orchestration, agent harnesses (OpenCode with DeepSeek & Xiaomi MiMo; Antigravity with Gemini), automated code auditing behind test suites
 
 ## Writing
 
