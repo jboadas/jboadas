@@ -11,7 +11,7 @@ I build and operate backend systems that have to stay up: Python services, Postg
 - **Python backends.** FastAPI, Django, and Flask services with AsyncIO and Pydantic; event-driven microservices, REST and streaming APIs, and the tests that keep them honest.
 - **Data quality.** Normalisation, fuzzy matching, blocking, and record linkage on dirty operational data, with precision and recall measured instead of guessed.
 - **Linux and automation.** Debian, Ubuntu, and SUSE fleets; Ansible for configuration management and zero-downtime deploys; Bash, Git, GitHub Actions, and CI/CD.
-- **AI-assisted engineering.** Multi-provider agent orchestration and AI coding agents in daily work, always behind automated tests and manual architectural review.
+- **AI-assisted engineering.** Multi-provider agent orchestration; OpenCode with DeepSeek/MiMo and Antigravity with Gemini, always behind automated tests and manual architectural review.
 
 ## Selected work
 
@@ -26,6 +26,17 @@ Two agents — Supervisor and Developer — coordinating over Redis pub/sub, wit
 ### [volumen-binance](https://github.com/jboadas/volumen-binance)
 
 A simulated trading bot built on asyncio, FastAPI, Redis, and the Binance WebSocket, with backtesting kept separate from the live strategy. The interesting part is the architecture, not the returns.
+
+## Reference implementations
+
+Small, self-contained labs built to verify architectural patterns and CI gates. They are explicitly separated from production claims. The three projects above belong to the same reference-implementation set.
+
+- **[job-fit](https://github.com/jboadas/job-fit)** — Deterministic job-fit evaluator combining BM25 retrieval over Markdown evidence with explicit regex rules and an optional LLM rationale hook. 65 tests, CI on Python 3.10–3.13.
+- **[async-ingest-workers](https://github.com/jboadas/async-ingest-workers)** — FastAPI + RabbitMQ ingestion pipeline with atomic PostgreSQL idempotency, fixed-TTL retry queues, DLQ routing and Testcontainers integration tests. 22 tests, CI on Python 3.11–3.13.
+- **[hybrid-pgvector-search](https://github.com/jboadas/hybrid-pgvector-search)** — Hybrid lexical + cosine vector retrieval on PostgreSQL/pgvector using SQLAlchemy 2.0 async, Alembic, Reciprocal Rank Fusion and a Recall/MRR/nDCG CI regression gate. 42 tests, CI with a real pgvector service.
+- **[otel-grafana-stack](https://github.com/jboadas/otel-grafana-stack)** — OpenTelemetry traces, custom RED metrics and correlated JSON logs routed through the Collector to Tempo, Prometheus, Loki and Grafana provisioned as code. 24 tests, CI against the full Compose stack.
+- **[k8s-terraform-blueprint](https://github.com/jboadas/k8s-terraform-blueprint)** — Reproducible platform blueprint pairing Terraform against LocalStack with a local kind cluster, Helm chart and automated smoke tests in CI. 9 unit tests plus Terraform and Kubernetes CI jobs.
+- **[retrieval-console](https://github.com/jboadas/retrieval-console)** — Agent-readable React 19 + TypeScript console for hybrid retrieval, with URL state, TanStack Query, Zod contracts, deterministic MSW fixtures and Playwright E2E. 13 unit/component and 4 E2E tests in CI.
 
 ## Experience
 
@@ -49,12 +60,13 @@ Earlier: enterprise systems and network administration at Grupo de Empresas J.S.
 
 ## Stack
 
-- **Languages:** Python 3 (expert), Bash
-- **Backend:** FastAPI, Django, Flask, AsyncIO, Pydantic, microservices, REST, SSE
-- **Data:** PostgreSQL, MySQL, Redis, NoSQL
-- **Systems:** Linux (Debian, Ubuntu, SUSE), Ansible, Docker, Git, GitHub Actions, CI/CD
-- **Testing:** pytest, Playwright, Selenium
-- **AI tooling:** multi-LLM orchestration, agent harnesses (OpenCode with DeepSeek & Xiaomi MiMo; Antigravity with Gemini), automated code auditing behind test suites
+- **Languages:** Python 3 (expert), Bash, SQL
+- **Backend & messaging:** FastAPI, Django, Flask, AsyncIO, Pydantic, RabbitMQ, REST, SSE
+- **Data & retrieval:** PostgreSQL, `pgvector`, SQLAlchemy 2.0 async, Alembic, MySQL, Redis, NoSQL
+- **Systems & infra:** Linux (Debian, Ubuntu, SUSE), Ansible, Docker, GitHub Actions; Kubernetes (`kind`), Helm and Terraform in labs only
+- **Observability & testing:** Prometheus, Grafana, Node Exporter; OpenTelemetry traces/metrics/logs in labs; `pytest`, Testcontainers, Playwright, Vitest
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, TanStack Query in labs; vanilla JavaScript, HTML and CSS in production
+- **AI tooling:** multi-LLM orchestration; agent harnesses (OpenCode with DeepSeek & Xiaomi MiMo; Antigravity with Gemini); automated code auditing backed by test suites
 
 ## Writing
 
